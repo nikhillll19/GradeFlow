@@ -1,0 +1,22 @@
+
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+dist-ssr/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Local files
+*.local
+
+# Logs
+*.log
+
+# Editor settings
+.vscode/
+.idea/
